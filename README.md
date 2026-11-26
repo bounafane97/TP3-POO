@@ -1,3 +1,5 @@
-# TP 4 — Carnet de notes
+# TP 5 — Tableau dynamique
 
-`tp4_carnet.cpp` contient le programme de carnet de notes en mode menu : ajout, affichage, modification, suppression, tri, statistiques et bonus.
+`tp5_tableau.cpp` montre un tableau manuel et sa comparaison avec `std::vector`.
+
+`tp5_copie_piege.cpp` est volontairement incorrect. Il illustre la copie superficielle et la double libération ; il est à compiler uniquement avec AddressSanitizer pour observer le diagnostic.
